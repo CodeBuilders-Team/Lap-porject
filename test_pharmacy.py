@@ -1,6 +1,5 @@
 import unittest
-from pharmacy import login, calculate_total, check_stock, calculate_average_price
-
+from Pharmacy import login, calculate_total, check_stock, calculate_average_price
 class TestPharmacySystem(unittest.TestCase):
 
     # اختبار 1: نجاح تسجيل الدخول ببيانات صحيحة
